@@ -1,4 +1,4 @@
-package demo;
+package demo.classdesign;
 
 class Aliment {
     public Aliment(String category) { // masqué le contructeur vide
@@ -15,8 +15,10 @@ class Pizza extends Aliment {
      * }
      */
 
-    void Pizza(String s) {
-    }
+    /*
+     * void Pizza(String s) {
+     * }
+     */
 
     //
     public Pizza(String name) {

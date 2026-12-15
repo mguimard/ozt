@@ -1,4 +1,4 @@
-package demo;
+package demo.classdesign;
 
 // import implicite
 // import java.lang.*;
@@ -14,7 +14,7 @@ class C1 extends C {
 // visibility levels
 // - public
 // - protected
-// - (rien) package firendly 
+// - (rien) package firendly
 // - private
 
 public class ClassesBasics /* extends Object */ {

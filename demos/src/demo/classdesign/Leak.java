@@ -1,4 +1,4 @@
-package demo;
+package demo.classdesign;
 
 class A {
     B b;
