@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.function.Consumer;
 import java.util.function.Function;
 import java.util.function.Supplier;
+import java.util.function.ToIntFunction;
 
 @FunctionalInterface
 interface MySupplier<Truc> {
@@ -23,6 +24,31 @@ interface MyMegaFunction<T,U,V,S,Q,P,O,R> {
 public class LambdaBasics {
 	
 	public static void main(String[] args) {
+		
+		List<String> strings = List.of("a" , "ab", "abc");
+		
+		Function<String, Integer> search = s -> s.indexOf("c");
+		ToIntFunction<String> searchv2 = s -> s.indexOf("c");
+		
+		String text = "a";
+		ToIntFunction<String> func = text::indexOf;
+		
+		List<Integer> indices = strings.stream().map(s -> s.indexOf("c")).toList();
+		List<Integer> indices2 = strings.stream().map(search).toList();
+
+	
+		System.out.println(indices);
+		
+		int i = 1;
+		char c = (char)(i + i);
+		
+		Integer n = 2;
+		Character c2 = (char) (n + n); 
+		
+		
+	}
+	
+	public static void main3(String[] args) {
 		List.of("alice", "bob", "bob")
 		.stream()
 		.filter(s -> {System.out.println("Filter1: " + s); return true;})
