@@ -73,6 +73,12 @@ record Voiture(String model) implements PeutRouler /*extends Vehicule*/ {
 	}
 }
 
+
+record R() {
+	static String t = "hello";	
+}
+
+
 // class Twingo extends Voiture{}
 
 public class RecordsBasics {
