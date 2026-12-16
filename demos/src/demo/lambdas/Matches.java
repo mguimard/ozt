@@ -8,13 +8,13 @@ public class Matches {
 	public static void main(String[] args) {
 		Stream<Integer> stream = Stream.iterate(1, i -> i + 1);
 		
-		final List[] l = { stream.map(i -> {
-			System.out.println("Map : " + i + " : " + l[0].size());
+		List<Integer> l = stream.map(i -> {
+			System.out.println("Map : " + i);
 			return i;
 		}).filter(i -> i < Integer.MAX_VALUE)
-		.toList()};
+		.toList();
 		
-		System.out.println("Fin de programme " + l[0].size());
+		System.out.println("Fin de programme " + l.size());
 	}
 	
 	public static void main3(String[] args) {
