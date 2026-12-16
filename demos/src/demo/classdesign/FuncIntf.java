@@ -1,14 +1,14 @@
 package demo.classdesign;
 
-class A {}
-class B extends A{}
-
-@FunctionalInterface
-interface Printer<Truc extends A> {
-	void show(Truc t);
-}
-
 public class FuncIntf {
+
+	static class A {}
+	static class B extends A{}
+	
+	@FunctionalInterface
+	interface Printer<Truc extends A> {
+		void show(Truc t);
+	}
 
 	public static void main(String[] args) {
 		

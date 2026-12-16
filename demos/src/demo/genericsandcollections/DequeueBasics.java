@@ -18,8 +18,7 @@ public class DequeueBasics {
 		Integer i = ints.pop();
 		
 		System.out.println(i); // 3
-		
-		
+
 	}
 	
 }
