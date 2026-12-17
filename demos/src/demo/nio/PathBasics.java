@@ -51,7 +51,11 @@ class Pizza implements Serializable {
 
 public class PathBasics {
 	
-	public static void main(String[] args) throws IOException {
+	public static void main(String[] args) {
+		System.out.println( Paths.get("coucou/relatif").toAbsolutePath());
+	}
+	
+	public static void main7(String[] args) throws IOException {
 		
 		Pizza p = new Pizza("Reine", 10.5f);
 		

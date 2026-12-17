@@ -16,6 +16,7 @@ import java.time.format.DateTimeFormatter;
 import java.time.temporal.Temporal;
 import java.time.temporal.TemporalAmount;
 import java.util.Date;
+import java.util.Locale;
 
 public class DateBasics {
 	
@@ -24,6 +25,12 @@ public class DateBasics {
 	static ZoneId CET = ZoneId.of("CET");
 	
 	public static void main(String[] args) {
+		Locale.setDefault(Locale.FRENCH);
+		System.out.println(LocalDate.now());
+		
+	}
+	
+	public static void main17(String[] args) {
 		System.out.println(DayOfWeek.MONDAY.getValue());
 		System.out.println(DayOfWeek.SUNDAY.getValue());
 		
