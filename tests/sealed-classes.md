@@ -2,10 +2,10 @@
 
 **What is the purpose of a sealed class in Java?**
 
-A. To allow any class to inherit from it freely
-B. To prevent all forms of inheritance
-C. To restrict which classes can inherit or implement it
-D. To create immutable objects only
+- A. To allow any class to inherit from it freely
+- B. To prevent all forms of inheritance
+- C. To restrict which classes can inherit or implement it
+- D. To create immutable objects only
 
 ---
 
@@ -13,10 +13,10 @@ D. To create immutable objects only
 
 **Which of the following is a valid modifier for a subclass of a sealed class?**
 
-A. `final`
-B. `sealed`
-C. `non-sealed`
-D. All of the above
+- A. `final`
+- B. `sealed`
+- C. `non-sealed`
+- D. All of the above
 
 ---
 
@@ -34,10 +34,10 @@ public class Dog extends Animal {
 }
 ```
 
-A. Compiles successfully
-B. Compilation error: Dog must be declared final, sealed, or non-sealed
-C. Compilation error: permits clause is not allowed
-D. Runtime exception due to missing modifier in Dog
+- A. Compiles successfully
+- B. Compilation error: Dog must be declared final, sealed, or non-sealed
+- C. Compilation error: permits clause is not allowed
+- D. Runtime exception due to missing modifier in Dog
 
 ---
 
@@ -45,10 +45,10 @@ D. Runtime exception due to missing modifier in Dog
 
 **Which of the following statements about `non-sealed` classes is TRUE?**
 
-A. A `non-sealed` class can extend a sealed class and prevent further subclassing
-B. A `non-sealed` class must also use a `permits` clause
-C. A `non-sealed` class allows unrestricted subclassing
-D. A `non-sealed` class must be abstract
+- A. A `non-sealed` class can extend a sealed class and prevent further subclassing
+- B. A `non-sealed` class must also use a `permits` clause
+- C. A `non-sealed` class allows unrestricted subclassing
+- D. A `non-sealed` class must be abstract
 
 ---
 
@@ -56,10 +56,10 @@ D. A `non-sealed` class must be abstract
 
 **Choose the correct usage of the `permits` clause:**
 
-A. A sealed class must use `permits`, unless all permitted subclasses are in the same file
-B. `permits` is optional if all permitted subclasses are nested
-C. A sealed interface can use `permits`
-D. All of the above
+- A. A sealed class must use `permits`, unless all permitted subclasses are in the same file
+- B. `permits` is optional if all permitted subclasses are nested
+- C. A sealed interface can use `permits`
+- D. All of the above
 
 ---
 
@@ -75,10 +75,10 @@ public final class Circle extends Shape {}
 public class Square extends Shape {}
 ```
 
-A. Compiles successfully
-B. Compilation error: `Square` must be `final`, `sealed`, or `non-sealed`
-C. Compilation error: `Circle` must not be `final`
-D. Runtime error when using `Square`
+- A. Compiles successfully
+- B. Compilation error: `Square` must be `final`, `sealed`, or `non-sealed`
+- C. Compilation error: `Circle` must not be `final`
+- D. Runtime error when using `Square`
 
 ---
 
@@ -94,10 +94,10 @@ public non-sealed class Car implements Vehicle {}
 public class Bike implements Vehicle {}
 ```
 
-A. Line 1 (interface declaration)
-B. Line 2 (Car)
-C. Line 3 (Bike)
-D. None – it compiles fine
+- A. Line 1 (interface declaration)
+- B. Line 2 (Car)
+- C. Line 3 (Bike)
+- D. None – it compiles fine
 
 ---
 
@@ -113,10 +113,10 @@ public final class Dog extends Animal {}
 public class Cat extends Animal {}
 ```
 
-A. Remove `sealed` from `Animal`
-B. Make `Cat` `final`, `sealed`, or `non-sealed`
-C. Add a `permits` clause to `Cat`
-D. Make `Animal` abstract
+- A. Remove `sealed` from `Animal`
+- B. Make `Cat` `final`, `sealed`, or `non-sealed`
+- C. Add a `permits` clause to `Cat`
+- D. Make `Animal` abstract
 
 ---
 
@@ -136,10 +136,10 @@ if (msg instanceof TextMessage tm) {
 }
 ```
 
-A. It shows how to use sealed classes with pattern matching
-B. It shows an invalid use of pattern matching
-C. It demonstrates dynamic sealing at runtime
-D. It causes a compilation error because `TextMessage` is `final`
+- A. It shows how to use sealed classes with pattern matching
+- B. It shows an invalid use of pattern matching
+- C. It demonstrates dynamic sealing at runtime
+- D. It causes a compilation error because `TextMessage` is `final`
 
 ---
 
@@ -159,7 +159,7 @@ package other;
 public final class Hexagon extends shapes.Shape {}
 ```
 
-A. Compiles and runs correctly
-B. Compilation error: `Hexagon` not listed in `permits`
-C. Compilation error: `Hexagon` not in the same package or module
-D. Both B and C
+- A. Compiles and runs correctly
+- B. Compilation error: `Hexagon` not listed in `permits`
+- C. Compilation error: `Hexagon` not in the same package or module
+- D. Both B and C
