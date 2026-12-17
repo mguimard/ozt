@@ -1,10 +1,12 @@
 package demo.dates;
 
+import java.time.DayOfWeek;
 import java.time.Duration;
 import java.time.Instant;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
+import java.time.Month;
 import java.time.Period;
 import java.time.ZoneId;
 import java.time.ZoneOffset;
@@ -22,6 +24,13 @@ public class DateBasics {
 	static ZoneId CET = ZoneId.of("CET");
 	
 	public static void main(String[] args) {
+		System.out.println(DayOfWeek.MONDAY.getValue());
+		System.out.println(DayOfWeek.SUNDAY.getValue());
+		
+		System.out.println(Month.JANUARY.getValue());
+	}
+	
+	public static void main16(String[] args) {
 		
 		MinguoDate md = MinguoDate.now();
 		System.out.println(md);

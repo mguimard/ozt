@@ -21,3 +21,8 @@
 - Les différents toString
 - allMatch/anyMatch/noneMatch
 - Court circuits !
+
+# Test 6
+
+- Multicatch
+- 
