@@ -15,7 +15,7 @@ sealed class Shape implements Drawable permits Triangle, CustomShape, Rectangle 
 }
 
 final class Triangle extends Shape{}
-non-sealed class CustomShape extends Shape {}
+non-sealed abstract class CustomShape extends Shape {}
 sealed class Rectangle extends Shape permits Square {}
 final class Square extends Rectangle{}
 
@@ -25,6 +25,10 @@ class Pizza{}
 
 
 public class SealedBasics {
+	
+	sealed class C {
+		non-sealed class C1 extends C{}
+	}
 
 	public static void main(String[] args) {
 		Shape t = new Triangle();
@@ -35,6 +39,14 @@ public class SealedBasics {
 			
 			default:
 			throw new IllegalArgumentException("Unexpected value: " + t);
+		}
+		
+		if(t instanceof Triangle) {
+			((Triangle) t).draw();
+		}
+		
+		if(t instanceof Triangle tri) {
+			tri.draw();
 		}
 		
 	}
