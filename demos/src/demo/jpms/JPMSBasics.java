@@ -9,7 +9,7 @@ public class JPMSBasics {
 
 	public static void main(String[] args) {
 		ServiceLoader<UserService> loader = ServiceLoader.load(UserService.class);
-		
+
 		loader.
 			forEach(impl -> {
 				Class<?> c = impl.getClass();
