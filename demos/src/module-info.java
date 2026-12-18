@@ -12,7 +12,7 @@ module demos {
 	
 	requires transitive MyServicesA;
 	requires transitive ImplB;
-	requires MyLib;
+
 	
 	uses UserService;
 }

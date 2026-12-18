@@ -23,10 +23,6 @@ public class JPMSBasics {
 				}
 			});
 		
-		/*
-		UserService impl = loader.findFirst().orElseThrow(RuntimeException::new);
-		System.out.println(impl.getUsers());
-		*/
 	}
 	
 }
