@@ -53,6 +53,9 @@ public class VARVARVAR {
 			
 		}
 		
+		var age = 21;
+		
+		var x = (Animal) null;		
 	}
 	
 	
